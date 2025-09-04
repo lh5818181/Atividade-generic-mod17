@@ -1,0 +1,17 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Concessionaria",
+            "request": "launch",
+            "mainClass": "Concessionaria",
+            "projectName": "mod17_d47129b1"
+        },
+        {
+            "type": "java",
+            "name": "Java",
+            "request": "launch",
+            "stopOnEntry": false
+        }
+    ]
+}
